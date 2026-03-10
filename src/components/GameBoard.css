@@ -1,0 +1,33 @@
+.game-board {
+  display: inline-block;
+  background: #daa520;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.board-row {
+  display: flex;
+}
+
+.board-cell {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #8b6914;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.board-cell:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* 移除边框重叠 */
+.board-row:not(:first-child) .board-cell {
+  border-top: none;
+}
+
+.board-cell:not(:first-child) {
+  border-left: none;
+}
